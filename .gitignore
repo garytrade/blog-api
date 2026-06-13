@@ -1,0 +1,9 @@
+venv/
+.env
+py/.env
+__pycache__/
+py/__pycache__/
+*.pyc
+.vscode/
+*.db
+py/*.db
